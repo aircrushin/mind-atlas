@@ -40,7 +40,7 @@ AI_MODEL=deepseek/deepseek-chat-v3-0324
 需要 JDK 17、Android SDK（platform 35 / build-tools 35）。
 ```
 ./gradlew assembleDebug        # app/build/outputs/apk/debug/app-debug.apk
-./gradlew assembleRelease      # 用 debug 签名，便于评审直接安装；当前版本 0.1.1
+./gradlew assembleRelease      # 未配置签名时产出未签名 release APK，由 Vibe Lab 平台统一签名；当前版本 0.1.1
 ./gradlew testDebugUnitTest    # 离线大脑、3D 布局、持久化、AI 可用状态单元测试
 ```
 不要把 `AI_API_KEY` / `LLM_API_KEY` 或 `secrets.properties` 带进构建环境；不提供时 APK 内不含任何 Key。
