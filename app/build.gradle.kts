@@ -33,8 +33,8 @@ android {
     buildTypes {
         release {
             isMinifyEnabled = false
-            // Debug keystore so the judge APK is installable; replace with a real key for store release.
-            signingConfig = signingConfigs.getByName("debug")
+            // Vibe Lab signs the release APK. Leave signingConfig unset so
+            // assembleRelease still succeeds when no keystore is present.
         }
     }
     compileOptions {
